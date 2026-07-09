@@ -1,4 +1,4 @@
-# download-all-org-repos
+#clone-all-private-org-repos
 Bash Script To Download All Repos From a Private Org
 
 # Requirements
